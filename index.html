@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WarehousePro - Warehouse Management System</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- Login / Register -->
+<div id="auth">
+  <form id="auth-form" class="auth-card">
+    <div class="brand"><i class="fa-solid fa-warehouse"></i> WarehousePro</div>
+    <h2 id="auth-title">Sign in</h2>
+    <input id="a-name" placeholder="Full name" autocomplete="name" hidden>
+    <input id="a-email" type="email" placeholder="Email" autocomplete="email" required>
+    <input id="a-pass" type="password" placeholder="Password (min 6 characters)" minlength="6" required>
+    <p id="auth-err" class="err"></p>
+    <button class="btn" id="auth-btn">Sign in</button>
+    <p class="muted">Demo: admin@warehouse.com / admin123</p>
+    <a href="#" id="auth-switch">Create an account</a>
+  </form>
+</div>
+
+<!-- Sidebar Navigation -->
+<nav class="sidebar" id="sidebar">
+  <div class="brand"><i class="fa-solid fa-warehouse"></i> WarehousePro</div>
+  <ul class="nav-links">
+    <li><a href="#dashboard"><i class="fa-solid fa-chart-pie"></i>Dashboard</a></li>
+    <li><a href="#products"><i class="fa-solid fa-box"></i>Products</a></li>
+    <li><a href="#stock"><i class="fa-solid fa-layer-group"></i>Stock</a></li>
+    <li><a href="#incoming"><i class="fa-solid fa-truck-ramp-box"></i>Incoming</a></li>
+    <li><a href="#outgoing"><i class="fa-solid fa-truck-fast"></i>Outgoing</a></li>
+    <li><a href="#locations"><i class="fa-solid fa-location-dot"></i>Locations</a></li>
+    <li><a href="#reports"><i class="fa-solid fa-file-lines"></i>Reports</a></li>
+  </ul>
+</nav>
+
+<main class="main-content">
+  <header class="top-bar">
+    <button class="icon-btn" id="menu" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+    <div class="search"><i class="fa-solid fa-magnifying-glass"></i><input id="search" placeholder="Search products by name, SKU or category"></div>
+    <button class="icon-btn" id="dark" aria-label="Toggle dark mode"><i class="fa-solid fa-moon"></i></button>
+    <span id="user" class="user"></span>
+    <button class="icon-btn" id="logout" aria-label="Log out"><i class="fa-solid fa-right-from-bracket"></i></button>
+  </header>
+  <section id="dashboard"></section>
+  <section id="products"></section>
+  <section id="stock"></section>
+  <section id="incoming"></section>
+  <section id="outgoing"></section>
+  <section id="locations"></section>
+  <section id="reports"></section>
+</main>
+
+<!-- Shared modal for forms -->
+<div id="modal" hidden>
+  <form id="modal-form" class="modal-card">
+    <h3 id="modal-title"></h3>
+    <div id="modal-body"></div>
+    <p id="modal-err" class="err"></p>
+    <div class="row"><button type="button" class="btn ghost" id="modal-cancel">Cancel</button><button class="btn">Save</button></div>
+  </form>
+</div>
+<div id="toast"></div>
+<script src="js/script.js"></script>
+</body>
+</html>
