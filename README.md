@@ -1,4 +1,4 @@
-# 🏗️ WarehousePro - Warehouse Management System
+#  WarehousePro - Warehouse Management System
 
 WarehousePro is a frontend-only warehouse management system built as part of my web development internship. It helps track inventory, manage stock levels, handle incoming and outgoing shipments, organise warehouse locations and generate inventory reports.
 
